@@ -120,10 +120,10 @@ fr:
       heading:
         title: Les fromages affinés
       rows:
-        - title: Chabichou  A.O.P.
-          text: 8,50 €
         - title: Roquefort A.O.P.
           text: 7,50 €
+        - title: Chabichou  A.O.P.
+          text: 8,00 €
         - title: Camembert au lait cru
           text: 8,00 €
         - title: Brebis du Pays Basque
@@ -143,7 +143,8 @@ fr:
         - title: Fromage Blanc *et son Coulis fruits Rouge ou Caramel au Beurre Salé*
           text: 8,50 €
         - title: Mousse au Chocolat Maison
-          text: 10,50 €
+          text: 11,00 €
+          src: /images/uploads/valrhona-logo-png_seeklogo-147244.png
         - title: Pâtisserie du jour Maison
           text: 10,00 €
         - title: Coupe de Fraises
@@ -155,18 +156,22 @@ fr:
       heading:
         title: Les desserts glacés
       rows:
-        - title: Caramel au Beurre Salé Liégeois
-          text: 9,50 €
-        - title: Café ou Chocolat Liégeois
-          text: 9,50 €
+        - title: Caramel au Beurre Salé Liégeois ou Café Liégeois
+          text: 9,80 €
+        - title: Chocolat Liégeois
+          text: 11,30 €
         - title: Profiteroles au Chocolat
-          text: 11,00 €
+          text: 12,80 €
         - title: Fraise Melba
-          text: 12,00 €
-        - title: Coupes de Glaces 2 parfums *(Vanille, Café, Chocolat, Rhum Raisin, Poire,
-            Pistache, Cassis, Citron Vert, Fraise, Framboise, Ananas, Caramel
-            Beurre salé)*
-          text: 8,50 €
+          text: 13,30 €
+        - title: >-
+            Coupes de Glaces 2 parfums de la Maison Dumas (*glacierlocal dont le
+            lait provient de la ferme Tartifume à Pessac)* 
+
+
+            *(Vanille de Bourbon, Café Arabica, Chocolat Gd Cru Valrhona, Cannelé, Yaourt, Mangue, Citron, Fraise du Sud Ouest, Pêche, Noisette française, Caramel Beurre salé)*
+          text: 8,80 €
+          src: /images/uploads/logo-maison-dumas.jpg
 en:
   blocks:
     - type: title
@@ -297,10 +302,10 @@ en:
       heading:
         title: Matured Cheeses
       rows:
-        - title: Chabichou (Goat Cheese) A.O.P.
-          text: 8,50 €
         - title: Roquefort A.O.P.
           text: 7,50 €
+        - title: Chabichou (Goat Cheese) A.O.P.
+          text: 8,50 €
         - title: Raw Milk Camembert
           text: 8,00 €
         - title: Brebis (Ewe Cheese) from Pays Basque
@@ -319,7 +324,8 @@ en:
         - title: White Cheese With red-fruits coulis or salted-butter Caramel
           text: 8,50 €
         - title: Homemade Chocolate Mousse
-          text: 10,50 €
+          text: 11,00 €
+          src: /images/uploads/valrhona-logo-png_seeklogo-147244.png
         - title: Homemade Pastry of the Day
           text: 10,00 €
         - title: Fresh Strawberries
@@ -331,16 +337,16 @@ en:
       heading:
         title: Ice cream Desserts
       rows:
-        - title: Liégeois Salted-Butter Caramel
-          text: 9,50 €
-        - title: Liégeois Coffee or Chocolate Flavored
-          text: 9,50 €
+        - title: Liégeois Salted-Butter Caramel or Liégeois Coffee
+          text: 9,80 €
+        - title: Liégeois Chocolate
+          text: 11,30 €
         - title: Chocolate Profiteroles
-          text: 11,00 €
+          text: 12,80 €
         - title: Strawberry Melba
-          text: 12,00 €
-        - title: |-
-            Two Scoops of Ice cream *(Vanilla, Chocolate, Strawberry, Raisin
-            & Rhum, Caramel, Raspberry, Lime, Blackcurrent, Peer, Pineapple,
-            Pistacchio)*
-          text: 8,50 €
+          text: 13,30 €
+        - title: Two Scoops of Ice cream from local ice cream maker Maison Dumas
+            *(Vanilla,Coffee, Chocolate, Peach, Lemon, Strawberry, Hazelnut,
+            Mango, Salted Caramel ,Yoghurt, Cannelé)*
+          text: 8,80 €
+          src: /images/uploads/logo-maison-dumas.jpg
