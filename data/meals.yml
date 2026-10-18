@@ -22,27 +22,19 @@ fr:
       heading:
         title: Les entrées
       rows:
-        - title: L’Entrée du jour
-          text: à l’ardoise
         - title: Œuf Mimosa au thon
           text: 9,50 €
-        - title: Grenier Médocain
-          text: 12,00 €
         - title: Soupe à l'Oignon Grattinée
           text: 13,50 €
         - title: Salade de Chèvre chaud rôti à l’huile de noix
           text: 12,50 €
-        - title: Hareng Pommes à l'Huile
-          text: 11,50 €
         - title: Assiette de Jambon de Bayonne
           text: 15,00 €
         - title: Saumon Gravlax
-          text: 15,50 €
-        - title: Escargots à la Bordelaise *(tomates, oignons chair à saucisse, persil…)*
-          text: 17,00 €
+          text: 15,00 €
         - title: Tartare de Crabe *(chair de crabe, tomates, avocat et sorbet citron
             vert)*
-          text: 18,50 €
+          text: 17,50 €
         - title: Œuf à la coque au Caviar d’Aquitaine *(Perlita)*
           text: 19,80 €
         - title: Foie Gras de Canard mi cuit au Lillet
@@ -52,16 +44,14 @@ fr:
     - type: table
       grid: medium
       heading:
-        title: Les œufs et plats végétariens
+        title: Les œufs
       rows:
         - title: Œuf Bacon
           text: 17,00 €
         - title: Omelette aux Cèpes
-          text: 27,50 €
+          text: 28,50 €
         - title: Omelette aux Truffes
-          text: 37,00 €
-        - title: Plat Végétarien du Moment
-          text: à l’ardoise
+          text: 38,00 €
     - type: table
       grid: medium
       heading:
@@ -70,9 +60,9 @@ fr:
         - title: Poisson du Jour
           text: "-"
         - title: 1ère Symphonie de Maître Lombard *(Saumon, Merlu et Saint Jacques)*
-          text: 29,00 €
+          text: 28,50 €
         - title: Noix de St Jacques aux Cèpes
-          text: 37,50 €
+          text: 36,50 €
         - title: Sole Grillée ou Meunière *(Selon Arrivage)*
           text: 44,50 €
     - type: table
@@ -81,24 +71,22 @@ fr:
       heading:
         title: Les classiques
       rows:
-        - title: Suprême de Volaille Rôti Crème Moutarde, Tagliatelles
-          text: 20,50 €
-        - title: Tartare de Bœuf *assaisonné ou non*
-          text: 22,00 €
-        - title: Rognons de Veau grillés Purée Maison
+        - title: Suprême de Volaille Rôti Sauce Foie Gras, Tagliatelles
           text: 21,50 €
         - title: Confit de Canard au four *(10 min cuisson) et ses Frites Maison*
           text: 22,00 €
-        - title: Tête de Veau Ravigote Pomme vapeur
+        - title: Tartare de Bœuf *assaisonné ou non*
           text: 22,50 €
+        - title: Tête de Veau Ravigote Pomme vapeur
+          text: 23,50 €
         - title: Foie de Veau poêlé au vinaigre de Xérès
-          text: 23,00 €
+          text: 24,00 €
         - title: "#### **Plat d’ouverture du Noailles en juin 1932 : « La Choucroute de
             Madame Homar »**"
-          text: 29,50 €
+          text: 28,00 €
           year: ""
         - title: Cèpes à la Bordelaise
-          text: 32,50 €
+          text: 28,00 €
         - title: Foie de Canard Frais Poêlé aux Fruits (Fra)
           text: 36,50 €
     - type: table
@@ -106,18 +94,16 @@ fr:
       heading:
         title: Les grillades
       rows:
-        - title: La Pièce du Boucher du jour
-          text: à l’ardoise
         - title: Magret de Canard Grillé 200g *avec ou sans Sauce au Poivre*
           text: 22,50 €
         - title: Entrecôte Grillée Sauce Bordelaise 300g
-          text: 29,00 €
+          text: 31,00 €
         - title: Tournedos Grillé *(Sauce au choix)*
-          text: 37,50 €
+          text: 38,50 €
         - title: Tournedos Rossini au Foie gras de Canard poêlé
-          text: 46,00 €
+          text: 46,50 €
         - title: Côte de Bœuf 1,2 Kg pour deux aux échalotes confites *(Sauce au choix)*
-          text: 89,50 €
+          text: 91,00 €
     - type: table
       grid: medium
       heading:
@@ -181,7 +167,6 @@ fr:
             Pistache, Cassis, Citron Vert, Fraise, Framboise, Ananas, Caramel
             Beurre salé)*
           text: 8,50 €
-    
 en:
   blocks:
     - type: title
@@ -206,27 +191,18 @@ en:
       heading:
         title: Starters
       rows:
-        - title: Starter of the day
-          text: à l’ardoise
         - title: Mimosa eggs with tuna
           text: 9,50 €
-        - title: Grenier Médocain
-          text: 12,00 €
         - title: Onion Soup
           text: 13,50 €
         - title: Goat cheese salad with walnut oil
           text: 12,50 €
-        - title: Herring with Potatoes in Oil
-          text: 11,50 €
-          year: ""
         - title: Bayonne Ham Plate (FR)
           text: 15,00 €
         - title: Salmon “Gravlax”
-          text: 15,50 €
-        - title: Snails Bordelaise style
-          text: 17,00 €
+          text: 15,00 €
         - title: Tartare of crab and avocado
-          text: 18,50 €
+          text: 17,50 €
         - title: Boiled Egg with Caviar from Aquitaine *(Perlita)*
           text: 19,80 €
         - title: Duck Foie Gras (FR)
@@ -236,16 +212,14 @@ en:
     - type: table
       grid: medium
       heading:
-        title: Eggs and Vegetarian Dishes
+        title: Eggs
       rows:
         - title: Fried eggs with bacon
           text: 17,00 €
         - title: Wild Mushrooms Cepes Omelette
-          text: 27,50 €
+          text: 28,50 €
         - title: Truffle Omelette
-          text: 37,00 €
-        - title: Vegetarian dish of the day
-          text: à l’ardoise
+          text: 38,00 €
     - type: table
       grid: medium
       heading:
@@ -254,9 +228,9 @@ en:
         - title: Fish of the Day
           text: "-"
         - title: The first Symphony by Master Lombard *(Salmon, Cod and Scallops)*
-          text: 29,00 €
+          text: 28,50 €
         - title: Fresh scallops with wild cepes mushrooms
-          text: 37,50 €
+          text: 36,50 €
         - title: Grilled or pan-fried Sole *(with mix of Vegetables)*
           text: 44,50 €
     - type: table
@@ -265,29 +239,27 @@ en:
       heading:
         title: Classics
       rows:
-        - title: Chicken breast with Pastas and Mustard Cream
-          text: 20,50 €
-        - title: Beef Tartare, seasoned or not, with Homemade Froes (FR)
-          text: 22,00 €
-        - title: Grilled Veal Kidneys withj homemade mash (EU)
+        - title: Chicken breast with Pastas and Foie Gras Sauce
           text: 21,50 €
         - title: Duck Confit in the Oven (10 min cooking) and Homemade Fries (FR)
           text: 22,00 €
-        - title: |-
-            
-            Veal head slices with a Ravigote Sauce
+        - title: Beef Tartare, seasoned or not, with Homemade Froes (FR)
           text: 22,50 €
         - title: |-
             
+            Veal head slices with a Ravigote Sauce
+          text: 23,50 €
+        - title: |-
+            
             Pan-Fried Calf’s liver
-          text: 23,00 €
+          text: 24,00 €
         - title: 'Opening Dish of Le Noailles in June 1932 : "La Choucroute de Madame
             Homar"'
-          text: 29,50 €
+          text: 28,00 €
         - title: |-
             
             Pan-Fried Cèpes with Parsley and Shallots
-          text: 32,50 €
+          text: 28,00 €
         - title: |-
             
             Pan-Fried Fresh Duck liver with Fruits (Fra)
@@ -297,19 +269,17 @@ en:
       heading:
         title: Grills
       rows:
-        - title: Meat of the day
-          text: à l’ardoise
         - title: Grilled Duck breast 200g with or without Peppercorn Sauce
           text: 22,50 €
         - title: Grilled &quot;Entrecôte&quot; 300 G. with “Sauce Bordelaise”
-          text: 29,00 €
+          text: 31,00 €
         - title: Grilled Beef tenderloin (&quot;Filet Mignon&quot;) *(Sauce in the
             choice)*
-          text: 37,50 €
+          text: 38,50 €
         - title: Beef tenderloin Rossini with a slice of pan-fried Duck Liver
-          text: 46,00 €
+          text: 46,50 €
         - title: Prime rib of Beef *(1.2 kilo to share between two people)*
-          text: 89,50 €
+          text: 91,00 €
     - type: table
       grid: medium
       heading:
