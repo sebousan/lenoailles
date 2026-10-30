@@ -1,6 +1,8 @@
 fr:
-  text: Le Restaurant va rouvrir ses portes d'ici la fin du mois !
+  text: Le Restaurant est maintenant ouvert après dix mois de travail. Nous vous
+    attendons avec impatience !
   state: info
 en:
-  text: The Restaurant will open its doors in the end of the month !
+  text: The Restaurant is now open, after ten months of work. We look forward to
+    seeing you !
   state: info
