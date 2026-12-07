@@ -128,10 +128,10 @@ fr:
           text: 8,00 €
         - title: Brebis du Pays Basque
           text: 9,00 €
-        - title: Assiette des 3 Bergers *(A choisir entre Camembert, Brebis, Rocamadour et
+        - title: Assiette des 3 Bergers *(A choisir entre Camembert, Brebis, Chabichou et
             Roquefort)*
           text: 15,00 €
-        - title: Assiette des 4 Bergers *(Camembert, Brebis, Rocamadour et Roquefort)*
+        - title: Assiette des 4 Bergers *(Camembert, Brebis, Chabichou et Roquefort)*
           text: 18,50 €
     - type: table
       grid: medium
