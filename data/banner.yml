@@ -1,8 +1,15 @@
 fr:
-  text: Le Restaurant est maintenant ouvert après dix mois de travail. Nous vous
-    attendons avec impatience !
-  state: info
+  text: Notre Carte Festive pour les 25 et 31 décembre et pour le 1er janvier est
+    disponible sur notre page
+    [Facebook](https://www.facebook.com/Le.Noailles?locale=fr_FR) et notre
+    compte
+    [Instagram](https://www.instagram.com/p/Dgz3WTaoZeR/?utm_source=ig_web_copy_link&dmpr=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==)
+    !
+  state: primary
 en:
-  text: The Restaurant is now open, after ten months of work. We look forward to
-    seeing you !
-  state: info
+  text: Our Festive Menu for the 25th and 31st of December and for the 1st of
+    January is available on our
+    [Facebook](https://www.facebook.com/Le.Noailles?locale=fr_FR) page and
+    [Instagram](https://www.instagram.com/p/Dgz3WTaoZeR/?utm_source=ig_web_copy_link&dmpr=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==)
+    account !
+  state: primary
