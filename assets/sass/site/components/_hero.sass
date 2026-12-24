@@ -9,3 +9,14 @@
         img
             filter: brightness(0.7)
             margin: 0
+    // hugolify-theme/v2 wraps the surtitle and the title in .heading, a flex column:
+    // keep the badge of the surtitle at the width of its text
+    .heading
+        align-items: flex-start
+        gap: 0
+        margin-bottom: 0
+        .surtitle
+            margin-bottom: .5rem
+    &-center .heading
+        @include media-breakpoint-up(md)
+            align-items: center

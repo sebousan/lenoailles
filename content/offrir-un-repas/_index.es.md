@@ -31,7 +31,7 @@ blocks:
     direction: ltr
   - type: gallery
     column: 3
-    ratio: 1.25
+    ratio: 0.8
     gallery:
       - image: null
         src: /images/uploads/IMGP1517.jpg

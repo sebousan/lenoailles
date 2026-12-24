@@ -5,11 +5,20 @@ logo:
   header: false
   footer: /assets/images/logo-footer.svg
 hero:
-  cover: 1600x350
-  cover_mobile: 375x200
+  cover:
+    desktop: 1600x350
+    mobile: 375x200
 image:
   retina:
     desktop: true
+
+# Header
+header:
+  expand: xl # breakpoint of the inline menu, see .navbar-expand-xl in assets/sass/layout/_header.sass
+
+# Icons
+icons:
+  set: bootstrap # keep the Bootstrap Icons names used in the content
 
 # Javascripts
 animation: false
@@ -45,14 +54,16 @@ admin:
   collections:
     config:
       files:
-        - nav-primary
-        - nav-secondary
-        - booking
-        - nav-legal
-        - nav-social
         - banner
         - footer
         - seo
+    menus:
+      files:
+        - nav-header-primary
+        - booking
+        - nav-footer-primary
+        - nav-legal
+        - nav-social
     cartes:
       enable: true
       files:

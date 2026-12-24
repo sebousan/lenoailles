@@ -1,0 +1,8 @@
+// Headings as wide as with hugolify-theme v1, where they were outside the container
+.block > .container > .heading
+    @include media-breakpoint-up(lg)
+        max-width: calc(66vw - #{$grid-gutter-width})
+
+// Images side by side: fill their column, so they keep the same height
+.block-images .half img
+    width: 100%

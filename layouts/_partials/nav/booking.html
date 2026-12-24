@@ -1,5 +1,5 @@
 {{- $currentPage := .RelPermalink -}}
-{{- $menu := site.Data.menu.booking -}}
+{{- $menu := hugo.Data.menu.booking -}}
 {{- with index $menu .Site.Language.Lang -}}
   {{- $menu = . -}}
 {{- end -}}
@@ -14,7 +14,7 @@
       <li {{- with $hasClass }} class="{{ delimit . ` ` }}"{{ end }}>
         {{- partial "nav/link" (dict "link" . "currentPage" $currentPage) -}}
         {{- if $hasChildren }}
-          <button class="dropdown-toggle" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+          <button class="dropdown-toggle js-dropdown-toggle" type="button" aria-expanded="false">
             <span class="visually-hidden">{{ i18n "navigation.dropdown" }}</span>
           </button>
           <ul class="dropdown-menu">

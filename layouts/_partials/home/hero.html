@@ -13,7 +13,7 @@
       {{- $picture_class := "hero-cover" -}}
       {{- $desktop := "1600x650" -}}
       {{- $mobile := "375x375" -}}
-      {{- $mobile := site.Params.hero.cover_mobile -}}
+      {{- $mobile := site.Params.hero.cover.mobile -}}
       {{- if .darken -}}
         {{- $picture_class = printf "%s hero-cover-darken" $picture_class -}}
       {{- end -}}

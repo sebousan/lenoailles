@@ -1,7 +1,12 @@
 .block-testimonials
     overflow: hidden
-    &-carousel .quote
-        --bs-card-bg: #{$light}
+    &.block-carousel
+        .quote
+            --bs-card-bg: #{$light}
+        // Full width carousel: hugolify-theme/v2 keeps it in the container
+        .splide
+            margin-left: calc(50% - 50vw)
+            margin-right: calc(50% - 50vw)
     .splide__slide
         &,
         &.is-prev,

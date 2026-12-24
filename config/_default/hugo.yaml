@@ -15,6 +15,9 @@ imaging:
   quality: 75
   resampleFilter: Lanczos
 markup:
+  goldmark:
+    renderer:
+      hardWraps: true
   tableOfContents:
     ordered: true
 pagination:

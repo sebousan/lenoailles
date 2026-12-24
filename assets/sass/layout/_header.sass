@@ -22,9 +22,13 @@ header[role="banner"]
         border: 0
         @include media-breakpoint-down(lg)
             margin-right: - $navbar-toggler-padding-x
-        > span
+        // Icon on ::before, the label of the button stays for its accessible name only
+        &::before
             --bs-navbar-toggler-icon-bg: #{escape-svg(url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'><path stroke='#{$header-color}' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/></svg>"))}
+            content: ''
             @extend .navbar-toggler-icon
+        span
+            display: none
     
     .logo
         color: $header-color

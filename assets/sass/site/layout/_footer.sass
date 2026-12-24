@@ -4,3 +4,20 @@ footer[role=contentinfo]
             height: 100px
     .hugolify
         display: none
+    // Columns of the footer: hugolify-theme/v2 puts the logo and the description in .brand
+    .top
+        @include media-breakpoint-up(md)
+            .grid
+                column-gap: 0
+            .brand
+                grid-column: span 6
+                grid-row: 1/4
+        @include media-breakpoint-down(md)
+            .grid,
+            .brand
+                padding-top: 0
+    .information .btn
+        margin-top: calc(#{$paragraph-margin-bottom} - var(--bs-btn-padding-y))
+    .bottom .row
+        @include media-breakpoint-down(md)
+            flex-direction: column

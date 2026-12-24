@@ -1,0 +1,12 @@
+{
+  "sum": "58833068638ba43f",
+  "dependencySources": {
+    "dependencies": {},
+    "devDependencies": {
+      "@fullhuman/postcss-purgecss": "github.com/hugolify/hugolify-theme-bootstrap",
+      "autoprefixer": "github.com/hugolify/hugolify-theme-bootstrap",
+      "postcss": "github.com/hugolify/hugolify-theme-bootstrap",
+      "postcss-cli": "github.com/hugolify/hugolify-theme-bootstrap"
+    }
+  }
+}

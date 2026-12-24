@@ -1,5 +1,5 @@
-{{- $class := partial "func/GetColClass" .grid -}}
-<section class="block-table {{- with .background }} block-bg{{ end }}" {{- partial "func/SetAnim" (dict "element" "block") }}>
+{{- $class := partial "func/GetColClass.html" .grid -}}
+<section class="block block-table {{- with .background }} block-bg{{ end }}" {{- partial "func/SetAnim" (dict "element" "block") }}>
   <div class="container">
 
     {{- partial "blocks/heading.html" (dict "heading" .heading "container" false) -}}
